@@ -1,11 +1,30 @@
-<div align="center">
+# AI Interview Coach — Monorepo
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Interactive mock interview and campus placement preparation platform for final-year engineering students.
 
-  <h1>Built with AI Studio</h2>
+## Architecture
+- `/frontend` — React (Vite), Tailwind CSS, Lucide React, Axios, React Context API
+- `/backend` — FastAPI, Uvicorn, Pydantic v2, SQLAlchemy (SQLite), Honest 4-State Evaluation Engine
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Local Run Instructions
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### 1. Start the FastAPI Backend (`http://localhost:8000`)
+```bash
+cd backend
+python -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn main:app --reload --port 8000
+```
 
-</div>
+### 2. Start the React Frontend (`http://localhost:5173`)
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+### 3. Connect Frontend to Live FastAPI Backend
+1. Open the app in your browser (`http://localhost:5173`).
+2. Click **API Config** in the top bar.
+3. Toggle **Use Mock Engine** off (`USE_MOCK = false`) and verify `http://localhost:8000/api` health check passes.

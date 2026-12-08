@@ -1,0 +1,6 @@
+{
+  "name": "AI Interview Coach",
+  "description": "Interactive campus placement mock interview platform with an Honest 4-State Evaluation Engine, multi-language code review, live voice/video studio, and rubric scorecards.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
